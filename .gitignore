@@ -1,0 +1,23 @@
+
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated ML models
+*.joblib
+*.pkl
+
+# Windows metadata
+*:Zone.Identifier
+
+# MLflow
+mlruns/
+mlartifacts/
+
+# Secrets
+.env
+.env.*
